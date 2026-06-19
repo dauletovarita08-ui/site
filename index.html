@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navbar Example</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <a class="navbar-brand" href="#">AutoCard</a>
+        <nav class="navbar-links">
+            <a href="#features">Features</a>
+            <a href="#models">Models</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="navbar-action">Sign In</button>
+    </header>
+    <main class="car-header">
+        <div class="car-header-copy">
+            <span class="car-label">Premium Car Showcase</span>
+            <h1>Discover the latest BMW models</h1>
+            <p>Explore high-performance design, advanced technology, and premium comfort in our featured lineup.</p>
+            <div class="car-header-actions">
+                <button class="primary-button">View Inventory</button>
+                <button class="secondary-button">Schedule Test Drive</button>
+            </div>
+        </div>
+        <div class="car-header-image">
+            <img src="https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=900" alt="BMW car hero" />
+        </div>
+    </main>
+
+    <section class="cars-grid">
+        <h2>Available Cars</h2>
+        <div class="grid">
+            <article class="car-card">
+                <img src="https://avatars.mds.yandex.net/i?id=76d1288c41c5a98fce4c809c043caa98f0ccb045-4450142-images-thumbs&n=13" alt="BMW M3" />
+                <div class="card-body">
+                    <h3>BMW M3</h3>
+                    <p class="price">$72,000</p>
+                    <p class="specs">425 hp · 0-60 mph 4.1s</p>
+                    <button class="buy-button" data-name="BMW M3">Buy</button>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://avatars.mds.yandex.net/i?id=0b8bec2883f6194b6952547d963287f65a8eb812-5233353-images-thumbs&n=13" alt="Mercedes-Benz" />
+                <div class="card-body">
+                    <h3>Mercedes-Benz S-Class</h3>
+                    <p class="price">$95,000</p>
+                    <p class="specs">V8 · Luxury comfort</p>
+                    <button class="buy-button" data-name="Mercedes-Benz S-Class">Buy</button>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://images.pexels.com/photos/244206/pexels-photo-244206.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tesla Model S" />
+                <div class="card-body">
+                    <h3>Tesla Model S</h3>
+                    <p class="price">$89,990</p>
+                    <p class="specs">Electric · 396 mi range</p>
+                    <button class="buy-button" data-name="Tesla Model S">Buy</button>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://avatars.mds.yandex.net/i?id=9e4797595d690babd08907570495ed141f89e3a2-8981832-images-thumbs&n=13" alt="Audi R8" />
+                <div class="card-body">
+                    <h3>Audi R8</h3>
+                    <p class="price">$142,000</p>
+                    <p class="specs">V10 · Supercar performance</p>
+                    <button class="buy-button" data-name="Audi R8">Buy</button>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://avatars.mds.yandex.net/i?id=54b967d1ff3b9ddd34d5ab1d776c66d9d262f192-4240926-images-thumbs&n=13" alt="Lexus LC" />
+                <div class="card-body">
+                    <h3>Lexus LC</h3>
+                    <p class="price">$97,000</p>
+                    <p class="specs">Hybrid · Grand touring</p>
+                    <button class="buy-button" data-name="Lexus LC">Buy</button>
+                </div>
+            </article>
+
+            <article class="car-card">
+                <img src="https://avatars.mds.yandex.net/i?id=0610c84d04ae8f6997a8007b06fa6e79f4efc533-4971443-images-thumbs&n=13" alt="Porsche 911" />
+                <div class="card-body">
+                    <h3>Porsche 911</h3>
+                    <p class="price">$115,000</p>
+                    <p class="specs">Iconic sports car</p>
+                    <button class="buy-button" data-name="Porsche 911">Buy</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+</script>
+
+    <section class="order-form-section" id="contact">
+        <div class="order-form">
+            <h2>Quick Purchase Form</h2>
+            <p>Fill out the form and our sales team will reach out to complete your order.</p>
+            <form id="purchaseForm">
+                <label>
+                    Full name
+                    <input type="text" name="name" required />
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" required />
+                </label>
+                <label>
+                    Phone
+                    <input type="tel" name="phone" />
+                </label>
+                <label>
+                    Selected car
+                    <select name="car">
+                        <option>BMW M3</option>
+                        <option>Mercedes-Benz S-Class</option>
+                        <option>Tesla Model S</option>
+                        <option>Audi R8</option>
+                        <option>Lexus LC</option>
+                        <option>Porsche 911</option>
+                    </select>
+                </label>
+                <label>
+                    Message (optional)
+                    <textarea name="message" rows="3"></textarea>
+                </label>
+                <div class="form-actions">
+                    <button type="submit" class="primary-button">Submit Order</button>
+                    <button type="reset" class="secondary-button">Reset</button>
+                </div>
+            </form>
+            <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">AutoCard</div>
+            <nav class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#models">Models</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <small>© 2026 AutoCard — All rights reserved</small>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.buy-button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const name = btn.dataset.name || 'this car';
+                alert(`Thanks — you selected to buy ${name}. Our sales team will contact you.`);
+            });
+        });
+
+        const form = document.getElementById('purchaseForm');
+        const feedback = document.getElementById('formFeedback');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const data = new FormData(form);
+            const payload = Object.fromEntries(data.entries());
+            feedback.textContent = 'Submitting…';
+            setTimeout(() => {
+                feedback.textContent = `Thanks ${payload.name}! We received your request to buy ${payload.car}.`;
+                form.reset();
+            }, 800);
+        });
+    </script>
+</body>
+</html>
